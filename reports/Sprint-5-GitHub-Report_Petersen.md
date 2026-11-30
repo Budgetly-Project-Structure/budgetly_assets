@@ -14,7 +14,7 @@
 
 ## Pull Requests Authored by Me (Merged During Sprint)
 
-Query used: `is:pr is:merged author:tylerpetersen1 merged:2026-11-04..2026-11-30` (run in each repo; data pulled from the GitHub REST API `pulls?state=closed` and `pulls/{n}/reviews`, merger cross-checked against the merge commits on `main`).
+Query used: `is:pr is:merged author:tylerpetersen1 merged:2026-11-04..2026-11-24` (run in each repo; data pulled from the GitHub REST API `pulls?state=closed` and `pulls/{n}/reviews`, merger cross-checked against the merge commits on `main`).
 
 Titles are the PR titles. Where a title was the default branch name, the Jira key is added from the commit subject. Reviewers: "Approved" means a formal GitHub approval on the PR. "No formal review (merged by X)" means my teammate merged it without leaving an approval. No PRs were closed without merging in the sprint window. Merge dates are local time; GitHub's API shows backend #49 and assets #12 as Nov 24 because it uses UTC.
 
